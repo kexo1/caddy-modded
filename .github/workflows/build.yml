@@ -2,7 +2,7 @@ name: Build and push custom Caddy image
 
 on:
   schedule:
-    - cron: '0 3 * * 0'
+    - cron: '0 23 * * 6' # Weekly Saturday 23:00 UTC (00:00 CET / 01:00 CEST, well before 03:00 Sunday updates)
   push:
     branches: [ main ]
     paths:
